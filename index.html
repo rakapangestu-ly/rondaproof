@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RondaProof — transparent arisan & group savings on Stellar testnet</title>
+<link rel="stylesheet" href="src/styles.css"></head>
+<body>
+<header><h1>🌀 RondaProof</h1><p>Transparent <em>arisan</em> (rotating group savings) &amp; patungan on Stellar.
+Every contribution is a real payment with a round memo — anyone can verify who paid, who hasn't, and whose turn it is. No spreadsheet, no "trust me".</p>
+<p class="badge">Stellar <strong>testnet</strong> demo — no real funds. Built solo by Raka Pangestu, AI-assisted (disclosed).</p></header>
+
+<section><h2>1. Create a circle</h2>
+<label>Circle ID <input id="cid" value="DEMO1" maxlength="10"></label>
+<label>Organizer Stellar address (testnet) <input id="organizer" size="60" placeholder="G..."></label>
+<label>Contribution per member (XLM) <input id="amount" type="number" value="5" min="0.1" step="0.1"></label>
+<label>Members (one per line) <textarea id="members" rows="4">Ana
+Budi
+Citra</textarea></label>
+<button id="create">Create shareable circle link</button>
+<p id="share"></p></section>
+
+<section><h2>2. Round status (verified live via Horizon)</h2>
+<label>Round <input id="round" type="number" value="1" min="1"></label>
+<button id="verify">Verify contributions on-chain</button>
+<button id="demo">Load verified demo circle</button>
+<div id="status"></div>
+<button id="csv" hidden>Download CSV proof</button></section>
+
+<section><h2>3. Pay your contribution</h2>
+<p>Pick your name in the status table to get a SEP-0007 payment URI for any Stellar wallet,
+or use the zero-setup demo payer: it creates a throwaway testnet account in your browser,
+funds it with Friendbot, and pays — so judges see the full flow in ~15 seconds.</p>
+<div id="paybox"></div></section>
+
+<footer><p>How it works: memo <code>RP:&lt;circle&gt;:R&lt;round&gt;:M&lt;member&gt;</code> + exact amount + organizer
+destination are matched against Horizon payment records. Rotation recipient = member[(round-1) mod n].
+Source + tests in this repo; real testnet proof in <code>testnet-proof.json</code>.</p></footer>
+<script src="src/lib.js"></script><script src="src/app.js"></script>
+</body></html>

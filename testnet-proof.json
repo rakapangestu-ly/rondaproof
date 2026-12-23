@@ -1,0 +1,31 @@
+{
+  "network": "Stellar testnet",
+  "horizon": "https://horizon-testnet.stellar.org",
+  "circle_id": "DEMO1",
+  "amount_xlm_per_member": "5",
+  "organizer": "GBKJFMKJX45CKK6LUWAPRBZ4KJHB2IFAEUP2PEDW7NOKBBF2AKM5TNJR",
+  "members": [
+    "GCOS7FDLNM4UPCQ53BOPBWGLUGTCWMUGUKTPNPQUFNRRJW75UQW4LBOS",
+    "GDTHWFXJBVTVC6VIRSCCTRQ3PPCM2APP7KGAU32TGBTBT22XM7MWY4US"
+  ],
+  "friendbot_hashes": {
+    "organizer": "fbca314625be3d639e7340cb122bf2064c8d6bc2cc6c0ba4b37d9d3559bb939d",
+    "member0": "189d63340f1b918e5c81a9a36213cfe182e918b8f94c43fa160e16a447782988",
+    "member1": "49500a55ab4b48c50c170362f8f53a1452b7a85cdbf96f53c6fab66c2f9bbf50"
+  },
+  "contributions": [
+    {
+      "member_index": 0,
+      "memo": "RP:DEMO1:R1:M0",
+      "tx_hash": "61458b313ac75c8204d1d5f8f697b32eced453cd33896de6a26552526422a28b",
+      "explorer": "https://stellar.expert/explorer/testnet/tx/61458b313ac75c8204d1d5f8f697b32eced453cd33896de6a26552526422a28b"
+    },
+    {
+      "member_index": 1,
+      "memo": "RP:DEMO1:R1:M1",
+      "tx_hash": "d3622ae453f649d81a7fa46fda534e13e19dee25dbb4e73659ccfc1d900b6149",
+      "explorer": "https://stellar.expert/explorer/testnet/tx/d3622ae453f649d81a7fa46fda534e13e19dee25dbb4e73659ccfc1d900b6149"
+    }
+  ],
+  "verified_via_horizon": true
+}
